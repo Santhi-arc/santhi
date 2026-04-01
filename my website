@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Santhi | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav {
+      background: #555;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 20px;
+      margin: 20px;
+      background: #fff;
+      border-radius: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #333;
+      color: #fff;
+      padding: 8px 12px;
+      margin: 5px;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: #fff;
+    }
+
+    button {
+      padding: 10px 15px;
+      background: #333;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Santhi</h1>
+    <p>Aspiring Engineer | 2029 Graduate</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! My name is Santhi. I am currently studying at Sri Vasavi Engineering College and will graduate in 2029. I am passionate about programming and continuously improving my technical skills.</p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <span>C</span>
+    <span>Data Structures</span>
+    <span>MS Word</span>
+    <span>MS Excel</span>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p><strong>Phone:</strong> 7569129065</p>
+    <p><strong>Address:</strong> Andhra Pradesh</p>
+    <br>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Santhi | Portfolio</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerText = "Thanks for visiting my portfolio!";
+    }
+  </script>
+
+</body>
+</html>
